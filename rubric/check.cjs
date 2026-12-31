@@ -33,8 +33,12 @@ const count=()=>txt('count'),state=()=>txt('state');
  await click('reset');await click('add');await click('auto');await click('pause');await p.waitForTimeout(1150);check('A13',await count(),'2 / 5');await click('pause');
  await p.waitForFunction(()=>document.getElementById('count').textContent==='5 / 5',null,{timeout:5500});check('A14',await state(),'可以装订');
  await click('edit');await click('auto');await click('add');await p.waitForTimeout(1200);check('A15',[await state(),await count()],['待排版','2 / 6']);
+ await p.locator('summary').click();await click('verify');
+ check('offline-check',[(await txt('report')).split('\n')[0],await count(),(await txt('report')).includes('×')],['13 / 13 通过','4 / 4',false]);
+ await flow('V3');await shot('selftest');
  check('runtime',errors,[]);await ctx.close()
  }
  fs.writeFileSync(path.join(out,'results.json'),JSON.stringify(data,null,2)+'\n');
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
+

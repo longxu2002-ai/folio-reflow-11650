@@ -84,3 +84,33 @@ $('step').onclick=()=>{
 };
 reset();
 
+// Expected rows transcribed from inputs/run.csv, independent of the update functions.
+$('verify').onclick=()=>{
+ const expected=[
+  ['ABCD',4,1,'可以装订'],['ABX1CD',2,2,'待排版'],['ABX1CD',2,2,'待排版'],
+  ['ABX1CD',3,2,'待排版'],['ABX1CD',3,2,'已暂停'],['ABX1CD',3,2,'已暂停'],
+  ['ABX1CD',3,2,'待排版'],['ABX1CD',3,2,'排版失败'],['ABX1CD',3,2,'待排版'],
+  ['ABX1CD',4,2,'待排版'],['ABX1CD',5,2,'可以装订'],['ABX1D',3,3,'待排版'],['ABX1D',4,3,'可以装订']
+ ];
+ const lines=[],quiet=$('quiet').checked;
+ let passed=0;
+ try{
+  $('quiet').checked=true;
+  $('reset').click();
+  expected.forEach(([order,k,rev,status],i)=>{
+   if(i)$('step').click();
+   const ids=order.match(/X1|[ABCD]/g);
+   const target=k+' / '+ids.length;
+   const ok=$('count').textContent===target&&$('state').textContent===status&&
+    pages.map(p=>p.id).join('')===order&&version===rev&&valid.size===k&&
+    Array.from(valid.keys()).join('')===ids.slice(0,k).join('')&&
+    $('bar').value===k&&$('bar').max===ids.length&&
+    $('remain').textContent.includes('待排 '+(ids.length-k)+' 页')&&
+    (i!==2||$('log').textContent.includes('已忽略过期回调'));
+   if(ok)passed++;
+   lines.push((ok?'✓ ':'× ')+i+'　'+$('count').textContent+'　'+$('state').textContent+
+    (ok?'':'　预期 '+target+' '+status+' R'+rev+' '+order));
+  })
+ }catch(err){lines.push('执行中断 · '+err.message)}
+ finally{$('quiet').checked=quiet;$('report').textContent=passed+' / 13 通过\n'+lines.join('\n')}
+};

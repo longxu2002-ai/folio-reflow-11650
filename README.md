@@ -13,3 +13,6 @@
 4. [验收与复测](rubric/acceptance.md) · [自动化检查](rubric/check.cjs) · [实测记录](evidence/results.json) · evidence 下的宽窄屏 PNG
 
 [SOURCES.md](SOURCES.md) 记录文件来源与 SHA-256。[LICENSE.md](LICENSE.md) 说明使用权。
+
+## 内置离线自测
+在 reference/index.html 展开「离线自测 · 全部 13 个状态」，按「从初稿运行自测」。只需支持 SVG 与 Web Animations 的现代浏览器，断网即可，无需安装 Node、Playwright 或特定版本的 Chrome。自测直接触发成品复位与回放按钮，按 inputs/run.csv 独立给出的 13 行预期，比对页序、版号、已确认 ID 前缀、计数、进度条、状态以及迟到回调被忽略的记录。应见 13 / 13 通过，最终 R3 的四页全部完成；任一行出现 × 即失败。可重复运行。

@@ -212,6 +212,32 @@
           "pass": true
         },
         {
+          "label": "offline-check",
+          "got": [
+            "13 / 13 通过",
+            "4 / 4",
+            false
+          ],
+          "expected": [
+            "13 / 13 通过",
+            "4 / 4",
+            false
+          ],
+          "pass": true
+        },
+        {
+          "label": "V3",
+          "got": [
+            true,
+            true
+          ],
+          "expected": [
+            true,
+            true
+          ],
+          "pass": true
+        },
+        {
           "label": "runtime",
           "got": [],
           "expected": [],
@@ -425,6 +451,32 @@
           "expected": [
             "待排版",
             "2 / 6"
+          ],
+          "pass": true
+        },
+        {
+          "label": "offline-check",
+          "got": [
+            "13 / 13 通过",
+            "4 / 4",
+            false
+          ],
+          "expected": [
+            "13 / 13 通过",
+            "4 / 4",
+            false
+          ],
+          "pass": true
+        },
+        {
+          "label": "V3",
+          "got": [
+            true,
+            true
+          ],
+          "expected": [
+            true,
+            true
           ],
           "pass": true
         },
