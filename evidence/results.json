@@ -1,0 +1,441 @@
+{
+  "browser": "159.0.8154.109",
+  "playwright": "1.62.1",
+  "offline": true,
+  "runs": [
+    {
+      "width": 1360,
+      "height": 940,
+      "checks": [
+        {
+          "label": "A1",
+          "got": "4 / 4",
+          "expected": "4 / 4",
+          "pass": true
+        },
+        {
+          "label": "V1",
+          "got": [
+            true,
+            true
+          ],
+          "expected": [
+            true,
+            true
+          ],
+          "pass": true
+        },
+        {
+          "label": "A2",
+          "got": [
+            "2 / 5",
+            "待排 3 页　40%",
+            [
+              "1 A ✓",
+              "2 B ✓"
+            ]
+          ],
+          "expected": [
+            "2 / 5",
+            "待排 3 页　40%",
+            [
+              "1 A ✓",
+              "2 B ✓"
+            ]
+          ],
+          "pass": true
+        },
+        {
+          "label": "A3",
+          "got": [
+            "2 / 5",
+            true
+          ],
+          "expected": [
+            "2 / 5",
+            true
+          ],
+          "pass": true
+        },
+        {
+          "label": "A4",
+          "got": [
+            "3 / 5",
+            "visible"
+          ],
+          "expected": [
+            "3 / 5",
+            "visible"
+          ],
+          "pass": true
+        },
+        {
+          "label": "A5",
+          "got": [
+            "已暂停",
+            true
+          ],
+          "expected": [
+            "已暂停",
+            true
+          ],
+          "pass": true
+        },
+        {
+          "label": "A6",
+          "got": [
+            "排版失败",
+            "3 / 5"
+          ],
+          "expected": [
+            "排版失败",
+            "3 / 5"
+          ],
+          "pass": true
+        },
+        {
+          "label": "A7",
+          "got": [
+            "5 / 5",
+            "可以装订"
+          ],
+          "expected": [
+            "5 / 5",
+            "可以装订"
+          ],
+          "pass": true
+        },
+        {
+          "label": "A8",
+          "got": [
+            "hidden",
+            "第 3 页插页，保留前 2 页。从第 3 页重新排版。",
+            true
+          ],
+          "expected": [
+            "hidden",
+            "第 3 页插页，保留前 2 页。从第 3 页重新排版。",
+            true
+          ],
+          "pass": true
+        },
+        {
+          "label": "A9",
+          "got": [
+            "2 / 5",
+            "第 3 页　/　X1 · v2"
+          ],
+          "expected": [
+            "2 / 5",
+            "第 3 页　/　X1 · v2"
+          ],
+          "pass": true
+        },
+        {
+          "label": "A10",
+          "got": [
+            "2 / 5",
+            "2 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "4 / 5",
+            "5 / 5",
+            "3 / 4",
+            "4 / 4"
+          ],
+          "expected": [
+            "2 / 5",
+            "2 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "4 / 5",
+            "5 / 5",
+            "3 / 4",
+            "4 / 4"
+          ],
+          "pass": true
+        },
+        {
+          "label": "A11",
+          "got": true,
+          "expected": true,
+          "pass": true
+        },
+        {
+          "label": "V2",
+          "got": [
+            true,
+            true
+          ],
+          "expected": [
+            true,
+            true
+          ],
+          "pass": true
+        },
+        {
+          "label": "A12",
+          "got": true,
+          "expected": true,
+          "pass": true
+        },
+        {
+          "label": "A13",
+          "got": "2 / 5",
+          "expected": "2 / 5",
+          "pass": true
+        },
+        {
+          "label": "A14",
+          "got": "可以装订",
+          "expected": "可以装订",
+          "pass": true
+        },
+        {
+          "label": "A15",
+          "got": [
+            "待排版",
+            "2 / 6"
+          ],
+          "expected": [
+            "待排版",
+            "2 / 6"
+          ],
+          "pass": true
+        },
+        {
+          "label": "runtime",
+          "got": [],
+          "expected": [],
+          "pass": true
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "checks": [
+        {
+          "label": "A1",
+          "got": "4 / 4",
+          "expected": "4 / 4",
+          "pass": true
+        },
+        {
+          "label": "V1",
+          "got": [
+            true,
+            true
+          ],
+          "expected": [
+            true,
+            true
+          ],
+          "pass": true
+        },
+        {
+          "label": "A2",
+          "got": [
+            "2 / 5",
+            "待排 3 页　40%",
+            [
+              "1 A ✓",
+              "2 B ✓"
+            ]
+          ],
+          "expected": [
+            "2 / 5",
+            "待排 3 页　40%",
+            [
+              "1 A ✓",
+              "2 B ✓"
+            ]
+          ],
+          "pass": true
+        },
+        {
+          "label": "A3",
+          "got": [
+            "2 / 5",
+            true
+          ],
+          "expected": [
+            "2 / 5",
+            true
+          ],
+          "pass": true
+        },
+        {
+          "label": "A4",
+          "got": [
+            "3 / 5",
+            "visible"
+          ],
+          "expected": [
+            "3 / 5",
+            "visible"
+          ],
+          "pass": true
+        },
+        {
+          "label": "A5",
+          "got": [
+            "已暂停",
+            true
+          ],
+          "expected": [
+            "已暂停",
+            true
+          ],
+          "pass": true
+        },
+        {
+          "label": "A6",
+          "got": [
+            "排版失败",
+            "3 / 5"
+          ],
+          "expected": [
+            "排版失败",
+            "3 / 5"
+          ],
+          "pass": true
+        },
+        {
+          "label": "A7",
+          "got": [
+            "5 / 5",
+            "可以装订"
+          ],
+          "expected": [
+            "5 / 5",
+            "可以装订"
+          ],
+          "pass": true
+        },
+        {
+          "label": "A8",
+          "got": [
+            "hidden",
+            "第 3 页插页，保留前 2 页。从第 3 页重新排版。",
+            true
+          ],
+          "expected": [
+            "hidden",
+            "第 3 页插页，保留前 2 页。从第 3 页重新排版。",
+            true
+          ],
+          "pass": true
+        },
+        {
+          "label": "A9",
+          "got": [
+            "2 / 5",
+            "第 3 页　/　X1 · v2"
+          ],
+          "expected": [
+            "2 / 5",
+            "第 3 页　/　X1 · v2"
+          ],
+          "pass": true
+        },
+        {
+          "label": "A10",
+          "got": [
+            "2 / 5",
+            "2 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "4 / 5",
+            "5 / 5",
+            "3 / 4",
+            "4 / 4"
+          ],
+          "expected": [
+            "2 / 5",
+            "2 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "3 / 5",
+            "4 / 5",
+            "5 / 5",
+            "3 / 4",
+            "4 / 4"
+          ],
+          "pass": true
+        },
+        {
+          "label": "A11",
+          "got": true,
+          "expected": true,
+          "pass": true
+        },
+        {
+          "label": "V2",
+          "got": [
+            true,
+            true
+          ],
+          "expected": [
+            true,
+            true
+          ],
+          "pass": true
+        },
+        {
+          "label": "A12",
+          "got": true,
+          "expected": true,
+          "pass": true
+        },
+        {
+          "label": "A13",
+          "got": "2 / 5",
+          "expected": "2 / 5",
+          "pass": true
+        },
+        {
+          "label": "A14",
+          "got": "可以装订",
+          "expected": "可以装订",
+          "pass": true
+        },
+        {
+          "label": "A15",
+          "got": [
+            "待排版",
+            "2 / 6"
+          ],
+          "expected": [
+            "待排版",
+            "2 / 6"
+          ],
+          "pass": true
+        },
+        {
+          "label": "runtime",
+          "got": [],
+          "expected": [],
+          "pass": true
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

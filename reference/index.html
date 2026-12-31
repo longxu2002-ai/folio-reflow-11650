@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>装订前的最后一页 · 山海印务</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f6f2e9;color:#213f3a;font:16px/1.55 system-ui,sans-serif;width:min(1120px,93%);padding:28px 0}header,.row,.rail{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #c4c7b6;padding-bottom:15px}small,header,b{font:bold 13px/1.6 monospace;letter-spacing:.08em}
+h1{font:700 clamp(27px,5vw,48px)/1.2 serif;letter-spacing:.025em;margin:28px 0 6px}p{margin:0 0 18px}
+main{display:grid;grid-template-columns:1.7fr 1fr;gap:16px}section,aside{border:1px solid #cecebe;border-radius:18px;background:#fffdf5;min-width:0;padding:clamp(13px,2vw,26px)}section{background:#19433f;color:#fffbea;border:none}svg{width:100%;display:block;max-height:340px;margin:4px auto}#count{font:700 clamp(33px,5vw,58px)/1.2 Georgia}#remain{color:#e6eca3}progress{width:100%;height:14px;accent-color:#e2ed87;margin:12px auto}progress::-webkit-progress-bar{background:#42605c;border-radius:10px}progress::-webkit-progress-value{background:#ebee9c;border-radius:10px}
+button,select{border:1px solid #bcc7b8;background:#fffef8;color:#213f3a;font:600 15px/1.4 system-ui;padding:11px;border-radius:9px;cursor:pointer;min-height:45px}button:disabled{opacity:.42;cursor:default}button:enabled:hover{border-color:#193f3b;box-shadow:0 2px 0 #dd7956}button:focus-visible,select:focus-visible{outline:3px solid #ec9967}#auto,#step{background:#e5ed99;border-color:transparent}.rail{justify-content:flex-start;gap:7px;margin:10px 0}.rail>*{flex:1;white-space:nowrap}select{min-width:0;width:100%}h2{font-size:18px;margin:0 0 10px}hr{border:0;border-top:1px solid #dad9cb;margin:18px 0}#reason{border-left:3px solid #fa945f;padding-left:11px;min-height:50px;color:#ffebc2;font-size:15px}#strip{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}#strip button{font:600 14px/1.5 monospace;min-width:50px;flex:1;padding:7px;background:transparent;color:white;border-color:#789b90}#strip .ok{background:#f7f2d9;color:#183b36}#strip [aria-current=true]{outline:3px solid #fc986f;outline-offset:1px}
+#log{font:14px/1.8 monospace;margin:10px 0;padding:0;list-style:none}#log li{border-bottom:1px dashed #d5d6c6;padding:6px 0}#state{border:1px solid #87a69c;border-radius:24px;padding:4px 12px}#leaf{transform-origin:270px 150px}label{cursor:pointer}input{accent-color:#254e42;width:18px;height:18px;vertical-align:middle}
+@media(max-width:800px){main{grid-template-columns:1fr}body{padding:14px 0}#strip button{min-width:39px;font-size:12px}.rail{gap:6px}button{padding:9px}}
+</style>
+<header><span>◒　山海印务　/　FOLIO</span><label><input type="checkbox" id="quiet"> 减弱动态</label></header>
+<h1>装订前的最后一页</h1><p>旅行相册《海风来信》　·　点选页签，检查每次改稿后的排版进度。</p>
+<main><section>
+<div class="row"><small id="edition"></small><span id="state"></span></div>
+<svg viewBox="0 0 540 300" role="img" aria-label="摊开的旅行相册，左侧为最后确认页，右侧为待排页或封底">
+<defs><linearGradient id="edge"><stop stop-color="#b8b99c"/><stop offset=".07" stop-color="#fff9dc"/><stop offset="1" stop-color="#f0e9cf"/></linearGradient>
+<path id="paper" d="M270 42 Q369 7 490 34 L490 255 Q379 230 270 266 Z"/>
+<g id="art"><rect width="176" height="123" rx="2" fill="#acd3c7"/><circle cx="126" cy="36" r="22" fill="#f6d266"/><path d="M0 81L46 32 98 88 147 58 176 76V123H0Z" fill="#427369"/><path d="M0 77 Q74 120 176 78V123H0Z" fill="#e17e57"/><path d="M14 103Q63 116 121 104M44 116H154" stroke="#fff3c4" stroke-width="3" fill="none"/></g></defs>
+<rect x="33" y="41" width="474" height="239" rx="14" fill="#112f2d"/>
+<rect x="32" y="31" width="476" height="243" rx="11" fill="#ca623f"/>
+<g stroke="#ad9f76" stroke-width="2" fill="#d2cba8"><use href="#paper" y="9"/><use href="#paper" y="9" transform="translate(540) scale(-1 1)"/></g>
+<use href="#paper" fill="url(#edge)"/><use href="#paper" transform="translate(540) scale(-1 1)" fill="url(#edge)"/>
+<use href="#art" x="69" y="65"/><text id="last" x="157" y="220" font-size="21" fill="#20463c" text-anchor="middle"/>
+<g text-anchor="middle" fill="#25544e"><text id="next" x="381" y="119" font-size="27" font-weight="bold"/><path d="M332 141h98" stroke="#d38559"/><text x="381" y="185" id="folio" font-size="20"/></g>
+<g id="leaf" visibility="hidden"><use href="#paper" fill="#f9f2cf" stroke="#b6a77d"/><use href="#art" x="292" y="68"/></g></svg>
+<div class="row" aria-live="polite"><strong id="count"></strong><strong id="remain"></strong></div>
+<progress id="bar" aria-label="已确认页"></progress><div id="reason"></div>
+<div id="strip" aria-label="页码与稳定标识"></div>
+<div class="rail"><button id="auto">自动排版</button><button id="pause">暂停</button><button id="retry">重试</button></div>
+</section>
+<aside><h2>01　改稿台</h2>
+<select id="pick" aria-label="操作位置"></select>
+<div class="rail"><button id="add">在此前插页</button><button id="del">删除本页</button><button id="edit">改内容</button></div>
+<small>上限 8 页，至少保留 1 页。✓ 表示已确认。</small>
+<hr><h2>02　模拟排版队列</h2>
+<div class="rail"><button id="commit">确认下一页</button><button id="late">旧回调</button><button id="fault">模拟失败</button></div>
+<div class="rail"><button id="step">回放下一事件</button><button id="reset">复位</button></div>
+<small id="cursor"></small><hr><h2>03　事件记录</h2><ol id="log" aria-live="polite"></ol>
+</aside></main>
+<script src="press.js"></script></html>

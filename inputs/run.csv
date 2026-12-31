@@ -1,0 +1,14 @@
+step,event,edition,ordered_page_id_and_content_version,valid_prefix,count,total
+0,initial,1,A:1 B:1 C:1 D:1,A B C D,4,4
+1,insert_before_C,2,A:1 B:1 X1:1 C:1 D:1,A B,2,5
+2,late_R1_C,2,A:1 B:1 X1:1 C:1 D:1,A B,2,5
+3,ack_X1,2,A:1 B:1 X1:1 C:1 D:1,A B X1,3,5
+4,pause,2,A:1 B:1 X1:1 C:1 D:1,A B X1,3,5
+5,ack_C_while_paused,2,A:1 B:1 X1:1 C:1 D:1,A B X1,3,5
+6,resume,2,A:1 B:1 X1:1 C:1 D:1,A B X1,3,5
+7,error_C,2,A:1 B:1 X1:1 C:1 D:1,A B X1,3,5
+8,retry_C,2,A:1 B:1 X1:1 C:1 D:1,A B X1,3,5
+9,ack_C,2,A:1 B:1 X1:1 C:1 D:1,A B X1 C,4,5
+10,ack_D,2,A:1 B:1 X1:1 C:1 D:1,A B X1 C D,5,5
+11,delete_C,3,A:1 B:1 X1:1 D:1,A B X1,3,4
+12,ack_D,3,A:1 B:1 X1:1 D:1,A B X1 D,4,4
